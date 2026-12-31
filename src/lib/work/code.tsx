@@ -79,7 +79,7 @@ export const CODE_PROJECTS: CodeProject[] = [
         .
       </>
     ),
-    url: "https://provviz.com",
+    url: "https://provviz-web.vercel.app",
     repositories: [
       {
         slug: "benwerner01/provviz",
@@ -105,7 +105,7 @@ export const CODE_PROJECTS: CodeProject[] = [
       {
         variant: "Misc",
         title: "ProvViz User Guide",
-        url: "https://provviz.com/user-guide.pdf",
+        url: "https://provviz-web.vercel.app/user-guide.pdf",
       },
     ],
     previews: [
